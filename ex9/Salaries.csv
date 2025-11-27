@@ -1,0 +1,11 @@
+company,job,degree,salary_more_then_100k
+Google,Software Engineer,Bachelor,True
+Microsoft,Data Scientist,Master,True
+Amazon,Product Manager,MBA,True
+Facebook,Backend Developer,Bachelor,True
+Apple,UI/UX Designer,Bachelor,False
+IBM,System Analyst,Master,False
+Netflix,DevOps Engineer,Bachelor,True
+Tesla,AI Researcher,PhD,True
+Oracle,Database Admin,Bachelor,False
+Adobe,Frontend Developer,Master,False
